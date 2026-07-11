@@ -1,0 +1,6 @@
+{
+  "name": "Trackify",
+  "description": "An intelligent iOS-themed personal finance assistant featuring Quick Tap entry, smart UPI payments tracking, adaptive budgeting, savings goals, and a server-side Gemini AI financial advisor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
